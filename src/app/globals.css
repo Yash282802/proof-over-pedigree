@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f6f7f9;
+  --ink: #14161a;
+  --muted: #5f6672;
+  --line: #e3e6eb;
+  --card: #ffffff;
+  --brand: #1f5eff;
+  --brand-ink: #163ea8;
+  --good: #1a8a5c;
+  --warn: #c07a00;
+  --bad: #d14a3a;
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--ink);
+  --font-sans: var(--font-pt-sans);
+  --font-mono: var(--font-spline-mono);
+  --font-display: var(--font-schibsted);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-pt-sans), "PT Sans", "Noto Sans Devanagari", sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+
+.font-display { font-family: var(--font-schibsted), "Schibsted Grotesk", sans-serif; }
+.font-body { font-family: var(--font-pt-sans), "PT Sans", sans-serif; }
+.font-code { font-family: var(--font-spline-mono), "Spline Sans Mono", monospace; }
